@@ -49,5 +49,4 @@ const productsSlice = createSlice({
 });
 
 const { reducer } = productsSlice;
-// export const { fetchAllProducts } = actions;
 export default reducer;
